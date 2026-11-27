@@ -15,15 +15,17 @@ To create a 3D model from given orthographic projection.
 6.	After finishing the sketch use finish sketch option to finalize the sketch.
 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+<img width="371" height="747" alt="Screenshot 2026-11-27 171330" src="https://github.com/user-attachments/assets/6d0c3fb7-b9b0-46ac-af93-dcbbed76ec5a" />
+
 
 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+<img width="347" height="687" alt="Screenshot 2026-11-27 171441" src="https://github.com/user-attachments/assets/4c3b3d2c-234b-413f-bd83-a18264d99f3c" />
+
 
 5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
+
 
 6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
@@ -31,7 +33,7 @@ To create a 3D model from given orthographic projection.
 
 7.	Use extrude option to convert 3D model from sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
+<img width="626" height="675" alt="Screenshot 2026-11-27 184345" src="https://github.com/user-attachments/assets/56a20bff-f74f-4f31-a17e-7df77fa9487e" />
 
 
 8.	After finishing the model convert to drawing sheet per  ISO standard.
