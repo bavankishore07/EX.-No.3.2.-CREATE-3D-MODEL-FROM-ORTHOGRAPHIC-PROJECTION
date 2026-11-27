@@ -26,10 +26,14 @@ To create a 3D model from given orthographic projection.
 5.	Use inspect feature to measure the dimensions of sketch.
 
 
+<img width="288" height="507" alt="Screenshot 2026-11-27 171619" src="https://github.com/user-attachments/assets/89348f8d-3447-4d85-a0ad-34e942407f70" />
+
 
 6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
+
+<img width="280" height="225" alt="Screenshot 2026-11-27 171757" src="https://github.com/user-attachments/assets/c4d0d5d2-1ba2-40d5-a126-1bece0a0b4c2" />
+
 
 7.	Use extrude option to convert 3D model from sketch
 
